@@ -1,2 +1,3 @@
 # Portfolio
-A portfolio that combines my infromation in one place
+Personal portfolio highlighting my cybersecurity labs, web dev projects, and technical write-ups.
+
